@@ -2,9 +2,9 @@
   "name": "telegram-lookup-bot",
   "version": "1.0.0",
   "description": "Secure Node.js Telegram Bot for Number Lookup API",
-  "main": "bot.js",
+  "main": "index.js",
   "scripts": {
-    "start": "node bot.js"
+    "start": "node index.js"
   },
   "engines": {
     "node": ">=18.0.0"
